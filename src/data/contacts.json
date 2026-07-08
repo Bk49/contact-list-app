@@ -1,0 +1,20 @@
+[
+    { 
+        "name" : "John Tan",
+        "phone" : "81234567",
+        "address" : "Blk 123 Apple Street",
+        "description" : "Only call when urgent."
+    },
+    { 
+        "name" : "Mary Jane",
+        "phone" : "81234592",
+        "address" : "Blk 123 Apple Street",
+        "description" : "Only call when urgent."
+    },
+    { 
+        "name" : "Bob Lee",
+        "phone" : "89782534",
+        "address" : "Blk 123 Apple Street",
+        "description" : "Only call when urgent."
+    }
+]
